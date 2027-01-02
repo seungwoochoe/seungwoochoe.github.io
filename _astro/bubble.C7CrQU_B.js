@@ -1,0 +1,1 @@
+function o(t,e){t.hidden=!e,t.textContent=e,d(t)}function d(t){if(t.style.width="",t.hidden)return;const e=document.createRange(),{paddingLeft:n,paddingRight:a}=getComputedStyle(t);e.selectNodeContents(t);const i=Math.max(0,...[...e.getClientRects()].map(({width:s})=>s));t.style.width=`${Math.ceil(i+parseFloat(n)+parseFloat(a))}px`}export{o as s};

@@ -1,0 +1,1 @@
+const o=(o,r)=>new Intl.NumberFormat(r,{useGrouping:!1}).format(o);export{o as d};

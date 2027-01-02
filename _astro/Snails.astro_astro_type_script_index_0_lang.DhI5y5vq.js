@@ -1,0 +1,1 @@
+import{C as a}from"./crowd.S0pJR00d.js";import{d as e}from"./seen.BsRjcwdI.js";import"./stage.CyW-Nklj.js";const o=document.querySelector("[data-snails]"),n=o.querySelector("canvas");e(n,async()=>{const s=new a(n,{across:640,unit:[.3,1.5],shows:1,gap:34,under:14,popsUp:!0});return await s.open("snails",["snail-chimney","snail-flag","snail-flowers"]),s});
